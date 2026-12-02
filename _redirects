@@ -1,0 +1,2 @@
+# Intentionally empty. Cloudflare Pages serves slug/index.html at clean trailing-slash URLs natively.
+# Add real cross-domain or legacy-path redirects below only when needed.
